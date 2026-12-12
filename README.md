@@ -1,5 +1,11 @@
 # makefun-boost-x-20261211
 
+[![make.fun · boost-x-daily-20261211-2000](https://make.fun/badge/boost-x-daily-20261211-2000.svg)](https://make.fun/bounty/boost-x-daily-20261211-2000?utm_source=github&utm_medium=readme&utm_campaign=badge)
+[![rank](https://make.fun/badge/boost-x-daily-20261211-2000/ShuimoStudio/makefun-boost-x-20261211/rank.svg)](https://make.fun/bounty/boost-x-daily-20261211-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=badge)
+[![reward](https://make.fun/badge/boost-x-daily-20261211-2000/ShuimoStudio/makefun-boost-x-20261211/reward.svg)](https://make.fun/bounty/boost-x-daily-20261211-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=badge)
+[![X @Cyrabit](https://img.shields.io/badge/X-%40Cyrabit-black?logo=x)](https://x.com/Cyrabit)
+[![GitHub ShuimoStudio](https://img.shields.io/badge/GitHub-ShuimoStudio-black?logo=github)](https://github.com/ShuimoStudio/makefun-boost-x-20261211)
+
 Boost make.fun's newest posts on X — entry for the make.fun bounty
 `boost-x-daily-20261211-2000` (https://make.fun/bounty/boost-x-daily-20261211-2000),
 submitted as @shuimo-studio.
